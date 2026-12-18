@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Package Details | Treasure Gate Travel</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icons/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/variables.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/pages.css" />
+</head>
+
+<body>
+  <div id="site-header"></div>
+
+  <main class="section">
+    <div class="container">
+      <div id="packageDetailsContainer" class="detail-grid">
+        <div>
+          <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=1200&q=80"
+            alt="Maldives Overwater Luxury" class="detail-hero-img" />
+          <div class="detail-card">
+            <span class="card-meta">Honeymoon &bull; Maldives &bull; 5 Days / 4 Nights</span>
+            <h1 style="color: var(--color-navy-900); margin: 0.4rem 0 1rem;">Maldives Overwater Luxury</h1>
+            <p style="color: var(--color-text-secondary);">
+              Unwind in a private overwater villa surrounded by crystal-clear lagoons. Includes airport speedboat
+              transfers, daily breakfast, and a romantic sunset dolphin cruise.
+            </p>
+          </div>
+
+          <div class="detail-card">
+            <h2>Itinerary Highlights</h2>
+            <ul class="check-list">
+              <li>Day 1: Arrival in Malé & speedboat transfer to resort</li>
+              <li>Day 2: Leisure & complimentary snorkeling excursion</li>
+              <li>Day 3: Sunset dolphin cruise</li>
+              <li>Day 4: Spa wellness voucher & beachfront dinner</li>
+              <li>Day 5: Breakfast & departure transfer</li>
+            </ul>
+          </div>
+
+          <div class="grid-2">
+            <div class="detail-card">
+              <h3>Included</h3>
+              <ul class="check-list">
+                <li>4 Nights Overwater Villa</li>
+                <li>Daily Breakfast</li>
+                <li>Return Speedboat Transfers</li>
+              </ul>
+            </div>
+            <div class="detail-card">
+              <h3>Excluded</h3>
+              <ul class="check-list x-list">
+                <li>International Flights</li>
+                <li>Travel Insurance</li>
+                <li>Personal Expenses</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <aside class="detail-card" style="position: sticky; top: 96px;">
+          <span class="card-meta">Starting From</span>
+          <div class="price" style="font-size: 2rem; margin: 0.35rem 0 1rem;">$1,890 <small>/ person</small></div>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin-bottom: 1.25rem;">
+            Travel enquiries are not automatically confirmed bookings. Our team will send you a tailored quotation.
+          </p>
+          <a href="./travel-request.html?package=maldives-overwater-luxury" class="btn btn-primary"
+            style="width: 100%; margin-bottom: 0.75rem;">
+            Send Booking Enquiry
+          </a>
+          <a href="./contact.html" class="btn btn-accent" style="width: 100%;">
+            WhatsApp Enquiry
+          </a>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module">
+    import { initPage } from '../assets/js/pages/common-page.js';
+    initPage('packages');
+  </script>
+  <script type="module" src="../assets/js/pages/package-details.js"></script>
+</body>
+
+</html>

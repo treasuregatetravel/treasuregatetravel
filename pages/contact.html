@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Treasure Gate Travel</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icons/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/variables.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/pages.css" />
+</head>
+
+<body>
+  <div id="site-header"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1 data-i18n="nav_contact">Contact Us</h1>
+      <p>Reach our travel advisors via message, phone, email, or WhatsApp.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="detail-grid">
+        <form id="contactForm" class="detail-card" novalidate>
+          <h2>Send a Message</h2>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="cName">Full Name *</label>
+              <input id="cName" type="text" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="cEmail">Email *</label>
+              <input id="cEmail" type="email" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="cPhone">Phone / WhatsApp</label>
+              <input id="cPhone" type="tel" class="form-control" />
+            </div>
+            <div class="form-group">
+              <label for="cSubject">Subject *</label>
+              <input id="cSubject" type="text" class="form-control" required />
+            </div>
+            <div class="form-group full-width">
+              <label for="cMessage">Message *</label>
+              <textarea id="cMessage" rows="5" class="form-control" required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top: 1.25rem;">Send Message</button>
+        </form>
+
+        <aside class="detail-card">
+          <h3>Contact Details</h3>
+          <p style="margin-bottom: 0.65rem;"><strong>Email:</strong> info@treasuregatetravel.com</p>
+          <p style="margin-bottom: 0.65rem;"><strong>Phone:</strong> +971 6 000 0000</p>
+          <p style="margin-bottom: 1.25rem;"><strong>Location:</strong> Sharjah, United Arab Emirates</p>
+          <a id="contactWhatsAppBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-accent"
+            style="width: 100%; margin-bottom: 1.5rem;">
+            Chat on WhatsApp
+          </a>
+          <iframe class="map-frame" title="Treasure Gate Travel Location Map" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=55.35%2C25.28%2C55.44%2C25.35&amp;layer=mapnik&amp;marker=25.315%2C55.395">
+          </iframe>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="../assets/js/pages/contact.js"></script>
+</body>
+
+</html>

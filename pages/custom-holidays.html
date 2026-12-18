@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Custom Holidays | Treasure Gate Travel</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icons/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/variables.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/pages.css" />
+</head>
+
+<body>
+  <div id="site-header"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1 data-i18n="nav_custom">Custom Holiday Planner</h1>
+      <p>Tell us your dream destination and preferences—we'll craft a tailored itinerary and quote.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <form id="customHolidayForm" class="form-card" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="chName">Full Name *</label>
+            <input id="chName" type="text" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="chEmail">Email Address *</label>
+            <input id="chEmail" type="email" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="chPhone">Phone / WhatsApp *</label>
+            <input id="chPhone" type="tel" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="chDest">Destination *</label>
+            <input id="chDest" type="text" class="form-control" placeholder="e.g. Switzerland, Maldives, Japan"
+              required />
+          </div>
+          <div class="form-group">
+            <label for="chDepart">Departure Date *</label>
+            <input id="chDepart" type="date" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="chReturn">Return Date *</label>
+            <input id="chReturn" type="date" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="chAdults">Adults *</label>
+            <input id="chAdults" type="number" min="1" value="2" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="chChildren">Children</label>
+            <input id="chChildren" type="number" min="0" value="0" class="form-control" />
+          </div>
+          <div class="form-group">
+            <label for="chHotel">Preferred Hotel Category</label>
+            <select id="chHotel" class="form-control">
+              <option value="3-star">3 Star</option>
+              <option value="4-star" selected>4 Star</option>
+              <option value="5-star">5 Star Luxury</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="chBudget">Estimated Budget (USD)</label>
+            <input id="chBudget" type="text" class="form-control" placeholder="e.g. $4,000 - $6,000" />
+          </div>
+          <div class="form-group full-width">
+            <label for="chNotes">Activities & Additional Requirements</label>
+            <textarea id="chNotes" rows="4" class="form-control"
+              placeholder="Honeymoon setup, private driver, family excursions..."></textarea>
+          </div>
+        </div>
+
+        <p id="durationPreview" style="margin: 1rem 0; font-weight: 600;"></p>
+        <button type="submit" class="btn btn-primary">Submit Custom Holiday Request</button>
+      </form>
+
+      <div id="customHolidayReceipt" style="display: none;"></div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="../assets/js/pages/custom-holidays.js"></script>
+</body>
+
+</html>

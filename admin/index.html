@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard | Treasure Gate Travel</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icons/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/variables.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/pages.css" />
+  <link rel="stylesheet" href="../assets/css/admin.css" />
+</head>
+
+<body>
+  <!-- Admin Login Gate -->
+  <div id="adminLoginGate" class="setup-wrapper">
+    <div class="setup-card" style="max-width: 440px;">
+      <h1 class="brand-title" style="margin-bottom: 0.35rem;">Treasure Gate Travel</h1>
+      <p style="color: var(--color-text-secondary); margin-bottom: 1.5rem;">Administrator Sign In (Role-Verified)</p>
+      <form id="adminLoginForm" class="form-grid" style="grid-template-columns: 1fr;">
+        <div class="form-group">
+          <label for="adminEmail">Admin Email</label>
+          <input id="adminEmail" type="email" class="form-control" required />
+        </div>
+        <div class="form-group">
+          <label for="adminPassword">Password</label>
+          <input id="adminPassword" type="password" class="form-control" required />
+        </div>
+        <button type="submit" class="btn btn-primary">Sign In to Admin Panel</button>
+      </form>
+      <p style="margin-top: 1rem; font-size: 0.85rem;">
+        <a href="../index.html" style="color: var(--color-turquoise-600); font-weight: 600;">&larr; Back to Public
+          Website</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Admin Dashboard Shell -->
+  <div id="adminShell" class="admin-shell" style="display: none;">
+    <aside class="admin-sidebar">
+      <div class="admin-brand">WGT ADMIN</div>
+      <button type="button" class="admin-nav-btn active" data-section="overview">Overview & Bookings</button>
+      <button type="button" class="admin-nav-btn" data-section="packages">Packages & Media</button>
+      <button type="button" class="admin-nav-btn" data-section="settings">Website Settings</button>
+      <div style="margin-top: auto; padding-top: 1rem;">
+        <a href="../index.html" class="admin-nav-btn" style="display: block;">View Live Site</a>
+        <button type="button" id="adminLogoutBtn" class="admin-nav-btn" style="color: #fca5a5;">Sign Out</button>
+      </div>
+    </aside>
+
+    <main class="admin-main">
+      <div class="admin-topbar">
+        <h1 style="color: var(--color-navy-900); font-size: 1.65rem;">Administration Dashboard</h1>
+        <button type="button" id="exportCsvBtn" class="btn btn-outline">Export Requests CSV</button>
+      </div>
+
+      <!-- Overview & Bookings Section -->
+      <section data-admin-section="overview">
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">Total Enquiries</div>
+            <div id="kpiTotalEnquiries" class="kpi-value">0</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">New Requests</div>
+            <div id="kpiNewRequests" class="kpi-value">0</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">In Progress</div>
+            <div id="kpiPendingRequests" class="kpi-value">0</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Confirmed</div>
+            <div id="kpiConfirmedRequests" class="kpi-value">0</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Customers</div>
+            <div id="kpiTotalCustomers" class="kpi-value">0</div>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <h2>Travel Requests & Booking Workflow</h2>
+          <div style="overflow-x: auto;">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Ref</th>
+                  <th>Customer</th>
+                  <th>Destination</th>
+                  <th>Status</th>
+                  <th>Internal Notes</th>
+                </tr>
+              </thead>
+              <tbody id="adminBookingsBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Packages & Media Section -->
+      <section data-admin-section="packages" style="display: none;">
+        <form id="addPackageForm" class="detail-card">
+          <h2>Add Holiday Package</h2>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="pkgTitle">Package Title *</label>
+              <input id="pkgTitle" type="text" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="pkgCat">Category</label>
+              <select id="pkgCat" class="form-control">
+                <option value="luxury">Luxury</option>
+                <option value="family">Family</option>
+                <option value="honeymoon">Honeymoon</option>
+                <option value="adventure">Adventure</option>
+                <option value="cultural">Cultural</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="pkgDays">Duration (Days)</label>
+              <input id="pkgDays" type="number" min="1" value="5" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="pkgPrice">Price (USD)</label>
+              <input id="pkgPrice" type="number" min="0" value="1490" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="pkgImageFile">Package Photo (Max 5 MB)</label>
+              <input id="pkgImageFile" type="file" accept="image/png,image/jpeg,image/webp" class="form-control" />
+            </div>
+            <div class="form-group full-width">
+              <label for="pkgSummary">Summary *</label>
+              <textarea id="pkgSummary" rows="3" class="form-control" required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Create Package</button>
+        </form>
+
+        <div class="detail-card">
+          <h3>Existing Packages</h3>
+          <div style="overflow-x: auto;">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Title</th>
+                  <th>Category</th>
+                  <th>Duration</th>
+                  <th>Price</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="adminPackagesBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Website Settings Section -->
+      <section data-admin-section="settings" style="display: none;">
+        <form id="settingsForm" class="detail-card">
+          <h2>Website & Contact Settings</h2>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="setCompanyName">Company Name</label>
+              <input id="setCompanyName" type="text" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="setEmail">Contact Email</label>
+              <input id="setEmail" type="email" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="setPhone">Telephone</label>
+              <input id="setPhone" type="text" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="setWhatsapp">WhatsApp Number (Digits only, e.g. 971500000000)</label>
+              <input id="setWhatsapp" type="text" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="setCurrency">Display Currency</label>
+              <select id="setCurrency" class="form-control">
+                <option value="USD">USD</option>
+                <option value="AED">AED</option>
+                <option value="EUR">EUR</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Save Settings</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="../assets/js/admin/dashboard.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinations | Treasure Gate Travel</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icons/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/variables.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/pages.css" />
+</head>
+
+<body>
+  <div id="site-header"></div>
+  <section class="page-banner">
+    <div class="container">
+      <h1 data-i18n="nav_destinations">Destinations</h1>
+      <p>Discover curated countries, iconic cities, and travel guides worldwide.</p>
+    </div>
+  </section>
+  <main class="section">
+    <div class="container">
+      <div id="destinationsGrid" class="grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80"
+              alt="Maldives" />
+          </div>
+          <div class="card-body">
+            <span class="card-meta">Indian Ocean</span>
+            <h3 class="card-title">Maldives</h3>
+            <p class="card-text">Best season: November to April. Overwater luxury and vibrant coral reefs.</p>
+            <div class="card-footer">
+              <a href="./destination-details.html?slug=maldives" class="btn btn-outline">Read Guide</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script type="module">
+    import { initPage } from '../assets/js/pages/common-page.js';
+    initPage('destinations');
+  </script>
+  <script type="module" src="../assets/js/pages/destinations.js"></script>
+</body>
+
+</html>

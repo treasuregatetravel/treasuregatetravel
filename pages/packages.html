@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Holiday Packages | Treasure Gate Travel</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icons/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/variables.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/pages.css" />
+</head>
+
+<body>
+  <div id="site-header"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1 data-i18n="nav_packages">Holiday Packages</h1>
+      <p>Filter international holiday packages by destination, duration, price, and travel style.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <form id="packageFilterForm" class="filter-bar">
+        <div class="form-group">
+          <label for="pkgSearch">Search</label>
+          <input id="pkgSearch" type="text" class="form-control" placeholder="Destination or title..." />
+        </div>
+        <div class="form-group">
+          <label for="pkgCategory">Category</label>
+          <select id="pkgCategory" class="form-control">
+            <option value="all">All Categories</option>
+            <option value="luxury">Luxury</option>
+            <option value="family">Family</option>
+            <option value="honeymoon">Honeymoon</option>
+            <option value="adventure">Adventure</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="pkgMaxPrice">Max Price (USD)</label>
+          <select id="pkgMaxPrice" class="form-control">
+            <option value="">Any Price</option>
+            <option value="1500">Under $1,500</option>
+            <option value="2000">Under $2,000</option>
+            <option value="3000">Under $3,000</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="pkgSort">Sort By</label>
+          <select id="pkgSort" class="form-control">
+            <option value="featured">Featured</option>
+            <option value="price_asc">Price: Low to High</option>
+            <option value="price_desc">Price: High to Low</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary" style="height: 42px;">Apply Filters</button>
+      </form>
+
+      <div id="packagesGrid" class="grid-3">
+        <!-- Populated dynamically in Phase 4 -->
+        <article class="card">
+          <div class="card-media">
+            <span class="card-badge">5 Days</span>
+            <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=800&q=80"
+              alt="Maldives" />
+          </div>
+          <div class="card-body">
+            <span class="card-meta">Honeymoon &bull; Maldives</span>
+            <h3 class="card-title">Maldives Overwater Luxury</h3>
+            <p class="card-text">Speedboat transfer, daily breakfast, sunset cruise, and private villa stay.</p>
+            <div class="card-footer">
+              <span class="price">$1,890 <small>/ person</small></span>
+              <a href="./package-details.html?slug=maldives-overwater-luxury" class="btn btn-outline">View Details</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module">
+    import { initPage } from '../assets/js/pages/common-page.js';
+    initPage('packages');
+  </script>
+  <script type="module" src="../assets/js/pages/packages.js"></script>
+</body>
+
+</html>

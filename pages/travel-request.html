@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Request | Treasure Gate Travel</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icons/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/variables.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/pages.css" />
+</head>
+
+<body>
+  <div id="site-header"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1 data-i18n="nav_request">Travel Booking Request</h1>
+      <p>Submit your travel enquiry to receive a tailored quotation and unique reference number.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <form id="travelRequestForm" class="form-card" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="trName">Full Name *</label>
+            <input id="trName" type="text" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="trEmail">Email Address *</label>
+            <input id="trEmail" type="email" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="trPhone">Phone / WhatsApp *</label>
+            <input id="trPhone" type="tel" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="trDest">Destination / Package *</label>
+            <input id="trDest" type="text" class="form-control" required />
+          </div>
+          <div class="form-group">
+            <label for="trDepart">Preferred Departure Date</label>
+            <input id="trDepart" type="date" class="form-control" />
+          </div>
+          <div class="form-group">
+            <label for="trTravelers">Number of Travellers *</label>
+            <input id="trTravelers" type="number" min="1" value="2" class="form-control" required />
+          </div>
+          <div class="form-group full-width">
+            <label for="trBudget">Estimated Budget (Optional)</label>
+            <input id="trBudget" type="text" class="form-control" placeholder="e.g. $2,500 - $4,000" />
+          </div>
+          <div class="form-group full-width">
+            <label for="trNotes">Additional Requests</label>
+            <textarea id="trNotes" rows="4" class="form-control"
+              placeholder="Room preferences, flight assistance, special occasions..."></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary" style="margin-top: 1.25rem;">Submit Travel Request</button>
+      </form>
+
+      <div id="requestConfirmation" style="display: none;"></div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script type="module" src="../assets/js/pages/travel-request.js"></script>
+</body>
+
+</html>

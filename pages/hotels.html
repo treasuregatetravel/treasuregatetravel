@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hotels & Resorts | Treasure Gate Travel</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icons/favicon.png" />
+  <link rel="stylesheet" href="../assets/css/variables.css" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/layout.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/pages.css" />
+</head>
+
+<body>
+  <div id="site-header"></div>
+  <section class="page-banner">
+    <div class="container">
+      <h1 data-i18n="nav_hotels">Hotels & Resorts</h1>
+      <p>Handpicked 4-star and 5-star properties across top global destinations.</p>
+    </div>
+  </section>
+  <main class="section">
+    <div class="container">
+      <div id="hotelsGrid" class="grid-3">
+        <article class="card">
+          <div class="card-media">
+            <span class="card-badge">5 Star</span>
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80"
+              alt="Luxury Resort" />
+          </div>
+          <div class="card-body">
+            <span class="card-meta">Maldives</span>
+            <h3 class="card-title">Azure Lagoon Resort & Spa</h3>
+            <p class="card-text">Private beach, infinity pool, fine dining, and family water villas.</p>
+            <div class="card-footer">
+              <span class="price">$420 <small>/ night</small></span>
+              <a href="./hotel-details.html?slug=azure-lagoon" class="btn btn-outline">View Hotel</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script type="module">
+    import { initPage } from '../assets/js/pages/common-page.js';
+    initPage('hotels');
+  </script>
+</body>
+
+</html>

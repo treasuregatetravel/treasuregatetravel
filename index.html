@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Treasure Gate Travel | International Holiday Packages & Luxury Travel</title>
+  <meta name="description"
+    content="Explore worldwide holiday packages, luxury hotels, curated tours, and custom travel planning with Treasure Gate Travel." />
+  <link rel="icon" type="image/png" sizes="64x64" href="./assets/icons/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/variables.css" />
+  <link rel="stylesheet" href="./assets/css/base.css" />
+  <link rel="stylesheet" href="./assets/css/layout.css" />
+  <link rel="stylesheet" href="./assets/css/components.css" />
+</head>
+
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="homeHeroCarousel" aria-label="Travel inspiration">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide is-active">
+          <img src="./assets/images/home-slide-coast.jpg" alt="" fetchpriority="high" />
+        </div>
+        <div class="hero-slide">
+          <img src="./assets/images/home-slide-mountains.jpg" alt="" />
+        </div>
+        <div class="hero-slide">
+          <img src="./assets/images/home-slide-islands.jpg" alt="" />
+        </div>
+        <div class="hero-slide">
+          <img src="./assets/images/home-slide-desert.jpg" alt="" />
+        </div>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-badge" data-i18n="hero_badge">International Luxury & Family Holidays</span>
+          <h1 class="hero-title" data-i18n="hero_title">Open Your Gate to Unforgettable Journeys</h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Discover curated holiday packages, handpicked 5-star resorts, and private tours tailored to your travel
+            style.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+            <a href="./pages/packages.html" class="btn btn-gold" data-i18n="hero_cta_primary">Explore Packages</a>
+            <a href="./pages/custom-holidays.html" class="btn btn-accent" data-i18n="hero_cta_secondary">Plan Custom
+              Trip</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-controls">
+        <button id="heroPreviousSlide" class="hero-arrow" type="button" aria-label="Previous slide">
+          <span aria-hidden="true">&#8249;</span>
+        </button>
+        <div class="hero-dots" role="group" aria-label="Choose a travel image">
+          <button class="hero-dot" type="button" aria-label="Show slide 1" aria-pressed="true"></button>
+          <button class="hero-dot" type="button" aria-label="Show slide 2" aria-pressed="false"></button>
+          <button class="hero-dot" type="button" aria-label="Show slide 3" aria-pressed="false"></button>
+          <button class="hero-dot" type="button" aria-label="Show slide 4" aria-pressed="false"></button>
+        </div>
+        <button id="heroNextSlide" class="hero-arrow" type="button" aria-label="Next slide">
+          <span aria-hidden="true">&#8250;</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Main Travel Search Bar -->
+    <div class="container">
+      <div class="search-card">
+        <form id="heroSearchForm" class="search-form">
+          <div class="form-group">
+            <label for="searchDestination" data-i18n="search_dest">Destination</label>
+            <input id="searchDestination" type="text" class="form-control" placeholder="Dubai, Maldives, Istanbul..." />
+          </div>
+          <div class="form-group">
+            <label for="searchDate" data-i18n="search_checkin">Departure Date</label>
+            <input id="searchDate" type="date" class="form-control" />
+          </div>
+          <div class="form-group">
+            <label for="searchTravelers" data-i18n="search_travelers">Travellers</label>
+            <select id="searchTravelers" class="form-control">
+              <option value="1">1 Traveller</option>
+              <option value="2" selected>2 Travellers</option>
+              <option value="3">3 Travellers</option>
+              <option value="4">4+ Family</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="searchType" data-i18n="search_type">Category</label>
+            <select id="searchType" class="form-control">
+              <option value="all">All Holidays</option>
+              <option value="luxury">Luxury</option>
+              <option value="family">Family</option>
+              <option value="honeymoon">Honeymoon</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary" style="height: 42px;" data-i18n="search_btn">Search</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Popular Destinations -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="sec_dest_eyebrow">Explore The World</span>
+          <h2 class="section-title" data-i18n="sec_dest_title">Popular Destinations</h2>
+          <p class="section-subtitle" data-i18n="sec_dest_sub">Handpicked countries and iconic cities loved by our
+            travellers.</p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80"
+                alt="Maldives" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Indian Ocean</span>
+              <h3 class="card-title">Maldives</h3>
+              <p class="card-text">Overwater villas, turquoise lagoons, and private island serenity.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=800&q=80"
+                alt="Istanbul" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Turkey</span>
+              <h3 class="card-title">Istanbul</h3>
+              <p class="card-text">Rich heritage, Bosphorus cruises, and vibrant culinary culture.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80"
+                alt="Paris" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">France</span>
+              <h3 class="card-title">Paris</h3>
+              <p class="card-text">Timeless elegance, art landmarks, and luxury city escapes.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80"
+                alt="Bali" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Indonesia</span>
+              <h3 class="card-title">Bali</h3>
+              <p class="card-text">Tropical resorts, lush rice terraces, and tranquil beach retreats.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Holiday Packages -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="sec_pkg_eyebrow">Best Sellers</span>
+          <h2 class="section-title" data-i18n="sec_pkg_title">Featured Holiday Packages</h2>
+          <p class="section-subtitle" data-i18n="sec_pkg_sub">All-inclusive and customizable packages designed for
+            comfort and value.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-media">
+              <span class="card-badge">5 Days</span>
+              <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?auto=format&fit=crop&w=800&q=80"
+                alt="Maldives Escape" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Honeymoon &bull; Maldives</span>
+              <h3 class="card-title">Maldives Overwater Luxury</h3>
+              <p class="card-text">Speedboat transfer, daily breakfast, sunset cruise, and private villa stay.</p>
+              <div class="card-footer">
+                <span class="price">$1,890 <small>/ person</small></span>
+                <a href="./pages/package-details.html" class="btn btn-outline">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <span class="card-badge">7 Days</span>
+              <img src="https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b?auto=format&fit=crop&w=800&q=80"
+                alt="Turkey Explorer" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Family &bull; Turkey</span>
+              <h3 class="card-title">Istanbul & Cappadocia Explorer</h3>
+              <p class="card-text">Guided city tours, boutique hotels, Bosphorus dinner cruise, and transfers.</p>
+              <div class="card-footer">
+                <span class="price">$1,250 <small>/ person</small></span>
+                <a href="./pages/package-details.html" class="btn btn-outline">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media">
+              <span class="card-badge">6 Days</span>
+              <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=800&q=80"
+                alt="Paris Getaway" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <span class="card-meta">Luxury &bull; France</span>
+              <h3 class="card-title">Paris Signature Escape</h3>
+              <p class="card-text">Central 5-star hotel, Seine river cruise, and private airport transfers.</p>
+              <div class="card-footer">
+                <span class="price">$1,640 <small>/ person</small></span>
+                <a href="./pages/package-details.html" class="btn btn-outline">View Details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Offer Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="offer-banner">
+          <div>
+            <span class="hero-badge" data-i18n="offer_badge">Limited Seasonal Offer</span>
+            <h2 style="font-size: clamp(1.5rem, 3vw, 2.1rem); margin-bottom: 0.5rem;" data-i18n="offer_title">
+              Save Up to 20% on Early Summer Escapes
+            </h2>
+            <p style="color: #cbd5e1;" data-i18n="offer_desc">
+              Book your customized family or honeymoon holiday enquiry before the season ends.
+            </p>
+          </div>
+          <a href="./pages/travel-request.html" class="btn btn-gold" data-i18n="offer_btn">Request Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="sec_why_eyebrow">Why Treasure Gate Travel</span>
+          <h2 class="section-title" data-i18n="sec_why_title">Travel With Complete Confidence</h2>
+        </div>
+        <div class="grid-4">
+          <div class="feature-card">
+            <div class="feature-icon">&#9992;</div>
+            <h3 class="card-title" style="margin-bottom: 0.4rem;" data-i18n="why_1_title">Tailored Itineraries</h3>
+            <p class="card-text" data-i18n="why_1_desc">Every trip is designed around your dates, budget, and preferred
+              pace.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">&#9733;</div>
+            <h3 class="card-title" style="margin-bottom: 0.4rem;" data-i18n="why_2_title">Handpicked Hotels</h3>
+            <p class="card-text" data-i18n="why_2_desc">We partner with verified 4-star and 5-star resorts worldwide.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">&#9742;</div>
+            <h3 class="card-title" style="margin-bottom: 0.4rem;" data-i18n="why_3_title">24/7 Support</h3>
+            <p class="card-text" data-i18n="why_3_desc">Dedicated travel advisors available via WhatsApp and email.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">&#10004;</div>
+            <h3 class="card-title" style="margin-bottom: 0.4rem;" data-i18n="why_4_title">Transparent Pricing</h3>
+            <p class="card-text" data-i18n="why_4_desc">Clear quotations with no hidden booking surprises.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section">
+      <div class="container">
+        <div class="newsletter-box">
+          <h2 style="font-size: 1.85rem; margin-bottom: 0.5rem;" data-i18n="news_title">Get Exclusive Travel Deals</h2>
+          <p style="color: #cbd5e1;" data-i18n="news_desc">
+            Subscribe to receive seasonal offers, new holiday packages, and travel inspiration.
+          </p>
+          <form id="newsletterForm" class="newsletter-form">
+            <input id="newsletterEmail" type="email" class="form-control" style="flex: 1;" placeholder="you@example.com"
+              required />
+            <button type="submit" class="btn btn-gold" data-i18n="news_btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script type="module" src="./assets/js/pages/home.js"></script>
+</body>
+
+</html>
